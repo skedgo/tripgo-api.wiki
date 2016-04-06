@@ -1,3 +1,5 @@
+> What are all these peculiar looking strings such as `pt_pub`?
+
 # Syntax
 
 The syntax of the mode string is like this:
