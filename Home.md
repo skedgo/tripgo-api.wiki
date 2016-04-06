@@ -14,6 +14,6 @@ And here are some details on concepts that you'll likely want to know more about
 - [[Regions and base URLs]]
 - [[Mode identifiers explained]]
 - [[Single-modal vs. multi-modal routing]]
-- [[Trips, groups and frequencies]]
+- [[Trips, groups, frequencies and templates]]
 - [[Locations and Cell IDs]]
 - [[Constructing URLs for images]]
