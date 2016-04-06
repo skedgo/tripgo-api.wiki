@@ -4,4 +4,4 @@ The way map regions are specified takes a bit of getting used to but it's worth 
 
 > Got it. And `cellIDHashCodes`?
 
-You typically call `locations.json` with the cell IDs, but if you want to cache this information on the client, then, later, you'll want to use `cellIDHashCodes` as the input. Here you, again, send the cell IDs but this time with the hash codes from the previous output. You'll then only get content for cells if their content changed.
+You typically call `locations.json` with the cell IDs, but if you want to cache this information on the client, then, later, you'll want to use `cellIDHashCodes` as the input. Here you, again, send the cell IDs but this time with the hash codes for each cell from the previous output. You'll then only get content for cells if their content changed.
