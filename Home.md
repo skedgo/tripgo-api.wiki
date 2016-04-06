@@ -15,5 +15,5 @@ And here are some details on concepts that you'll likely want to know more about
 - [[Mode identifiers explained]]
 - [[Single-modal vs. multi-modal routing]]
 - [[Trips, groups, frequencies and templates]]
-- [[Locations, cell IDs and hashcodes]]
+- [[Locations, cell IDs and hash codes]]
 - [[Constructing URLs for images]]
