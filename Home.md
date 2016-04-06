@@ -1,15 +1,4 @@
-# API Specs
-
-- [Swagger UI](http://planck.buzzhives.com/swagger/index.html)
-- [Swagger editor](http://editor.swagger.io/#/?import=http://planck.buzzhives.com/tripgo.swagger.yaml)
-
-# Documentation
-
-Take a look at these before you get started:
-
-- [[Getting Started]]
-
-And here are some details on concepts that you'll likely want to know more about soon after:
+This Wiki is a collection of details on concepts that you'll likely soon want to know more about when you dig into our API:
 
 - [[Regions and base URLs]]
 - [[Mode identifiers explained]]
